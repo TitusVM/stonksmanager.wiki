@@ -1,0 +1,1 @@
+[Le Rapport.pdf se trouve ici](uploads/3425d5f9cb3d82016a7899cb96e0ec52/_P2_StonksManager_AbeleMoreiraCoroli.pdf)
